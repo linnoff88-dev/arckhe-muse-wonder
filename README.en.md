@@ -1,6 +1,6 @@
 # 🏁 Muse Wonder — the Meta AI that passed Opus
 
-[![Meta just passed Opus — Muse Wonder in charts](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Meta just passed Opus — Muse Wonder in charts](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ On October 12, 2026, Meta released two AI models, Muse Wonder and Muse Wonder Fu
 
 ## 📖 Guide
 
-Comparison charts, where it loses, pricing, how to use and how to test: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Comparison charts, where it loses, pricing, how to use and how to test: **https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/en/**
 
 ## 🎬 Videos
 

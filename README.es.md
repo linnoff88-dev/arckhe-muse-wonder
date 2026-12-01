@@ -1,6 +1,6 @@
 # 🏁 Muse Wonder — la IA de Meta que superó a Opus
 
-[![Meta superó a Opus — Muse Wonder en gráficos](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Meta superó a Opus — Muse Wonder en gráficos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ El 12 de octubre de 2026 Meta lanzó dos modelos de inteligencia artificial, Mus
 
 ## 📖 Guía
 
-Gráficos comparativos, dónde pierde, precio, cómo usar y cómo probar: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Gráficos comparativos, dónde pierde, precio, cómo usar y cómo probar: **https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/es/**
 
 ## 🎬 Videos
 
