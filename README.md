@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸ÂÂ Muse Wonder ê¢â¬â a IA da Meta que passou o Opus
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -20,7 +20,7 @@ GrêÂ¡ficos comparativos, onde perde, preêÂ§o, como usar e como testar:
 
 ## ê°Å¸Å½Â¬ VêÂ­deos
 
-- Explicativo 16:9 (2 min 15 s, [YouTube](https://www.youtube.com/watch?v=orU-IRYyh5k)) e reel 9:16 (40 s, [YouTube](https://www.youtube.com/shorts/FyEzfekpa10)): na [release video-v1.0.0](https://github.com/linnoff88-dev/muse-wonder/releases/tag/video-v1.0.0) e no guia.
+- Explicativo 16:9 (2 min 15 s, [YouTube](https://www.youtube.com/watch?v=orU-IRYyh5k)) e reel 9:16 (40 s, [YouTube](https://www.youtube.com/shorts/FyEzfekpa10)): na [release video-v1.0.0](https://github.com/linnoff88-dev/arckhe-muse-wonder/releases/tag/video-v1.0.0) e no guia.
 
 ## Em nêÂºmeros (fontes no guia)
 
@@ -36,6 +36,6 @@ Pesquisa de 14/10/2026 êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
