@@ -25,4 +25,4 @@ Gráficos comparativos, dónde pierde, precio, cómo usar y cómo probar: **http
 | Índice Artificial Analysis | 56 | 52 | **58** | 53 |
 | Precio por 1M tokens (entrada/salida) | solo Muse Code | US$ 4 / 20 | US$ 4 / 20 | US$ 10 / 50 |
 
-Investigación del 14/10/2026 · [ARCKHÉ AI](https://ARCKHÉ AI)
+Investigación del 14/10/2026 · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
