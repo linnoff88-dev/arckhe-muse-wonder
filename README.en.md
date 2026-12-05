@@ -1,6 +1,6 @@
 # 🏁 Muse Wonder — the Meta AI that passed Opus
 
-[![Meta just passed Opus — Muse Wonder in charts](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/en/)
+[![Meta just passed Opus — Muse Wonder in charts](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/)](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

@@ -1,6 +1,6 @@
 # 🏁 Muse Wonder — la IA de Meta que superó a Opus
 
-[![Meta superó a Opus — Muse Wonder en gráficos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/es/)
+[![Meta superó a Opus — Muse Wonder en gráficos](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/)](https://linnoff88-dev.github.io/arckhe-muse-wonder/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
